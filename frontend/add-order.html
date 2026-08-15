@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Add Order
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2 class="logo">
+            Command Center
+        </h2>
+
+        <nav>
+
+            <a href="index.html">
+                Dashboard
+            </a>
+
+            <a href="orders.html">
+                Orders
+            </a>
+
+            <a
+                href="add-order.html"
+                class="active"
+            >
+                Add Order
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+                    Add New Order
+                </h1>
+
+                <p>
+                    Enter order information
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="form-card">
+
+            <form id="orderForm">
+
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Order Number
+                        </label>
+
+                        <input
+                            type="text"
+                            id="orderNumber"
+                            placeholder="ORD101"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Customer Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customerName"
+                            placeholder="Rahul Sharma"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Product Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="productName"
+                            placeholder="Running Shoes"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Product Cost
+                        </label>
+
+                        <input
+                            type="number"
+                            id="productCost"
+                            placeholder="1000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Selling Price
+                        </label>
+
+                        <input
+                            type="number"
+                            id="sellingPrice"
+                            placeholder="2000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Shipping Cost
+                        </label>
+
+                        <input
+                            type="number"
+                            id="shippingCost"
+                            placeholder="100"
+                            value="0"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            RTO Cost
+                        </label>
+
+                        <input
+                            type="number"
+                            id="rtoCost"
+                            placeholder="0"
+                            value="0"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Other Cost
+                        </label>
+
+                        <input
+                            type="number"
+                            id="otherCost"
+                            placeholder="0"
+                            value="0"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Status
+                        </label>
+
+                        <select id="orderStatus">
+
+                            <option value="ORDERED">
+                                Ordered
+                            </option>
+
+                            <option value="PICKED_UP">
+                                Picked Up
+                            </option>
+
+                            <option value="SHIPPED">
+                                Shipped
+                            </option>
+
+                            <option value="DELIVERED">
+                                Delivered
+                            </option>
+
+                            <option value="RETURNED">
+                                Returned
+                            </option>
+
+                            <option value="RTO">
+                                RTO
+                            </option>
+
+                            <option value="CANCELLED">
+                                Cancelled
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="primary-btn submit-btn"
+                >
+                    Create Order
+                </button>
+
+
+                <p
+                    id="formMessage"
+                    class="form-message"
+                ></p>
+
+
+            </form>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

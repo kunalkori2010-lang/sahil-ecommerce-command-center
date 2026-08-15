@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>E-Commerce Command Center</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2 class="logo">
+            Command Center
+        </h2>
+
+        <nav>
+
+            <a href="index.html" class="active">
+                Dashboard
+            </a>
+
+            <a href="orders.html">
+                Orders
+            </a>
+
+            <a href="add-order.html">
+                Add Order
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div class="topbar">
+
+            <div>
+                <h1>Seller Dashboard</h1>
+
+                <p>
+                    Track your orders and business performance
+                </p>
+            </div>
+
+            <a
+                href="add-order.html"
+                class="primary-btn"
+            >
+                + Add Order
+            </a>
+
+        </div>
+
+
+        <!-- DASHBOARD CARDS -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <h3>
+                    Total Orders
+                </h3>
+
+                <p id="totalOrders">
+                    0
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Delivered
+                </h3>
+
+                <p id="delivered">
+                    0
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Returned
+                </h3>
+
+                <p id="returned">
+                    0
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    RTO
+                </h3>
+
+                <p id="rto">
+                    0
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Cancelled
+                </h3>
+
+                <p id="cancelled">
+                    0
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Revenue
+                </h3>
+
+                <p id="revenue">
+                    ₹0
+                </p>
+
+            </div>
+
+
+            <div class="card profit-card">
+
+                <h3>
+                    Net Profit
+                </h3>
+
+                <p id="netProfit">
+                    ₹0
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECENT ORDERS -->
+
+        <section class="table-section">
+
+            <div class="section-header">
+
+                <h2>
+                    Recent Orders
+                </h2>
+
+                <a href="orders.html">
+                    View All
+                </a>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Product</th>
+                        <th>Status</th>
+                        <th>Amount</th>
+                        <th>Profit/Loss</th>
+                    </tr>
+
+                    </thead>
+
+
+                    <tbody id="recentOrdersBody">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
